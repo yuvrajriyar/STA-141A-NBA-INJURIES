@@ -1,6 +1,10 @@
 # NBA Injury Risk Analysis
 
-A team-based UC Davis statistical computing project examining historical NBA injury patterns and evaluating machine-learning models for injury-risk prediction.
+**How well can historical player data distinguish recorded injury outcomes?** Our UC Davis team compared logistic regression, random forest and XGBoost in R.
+
+[Results](#key-findings) · [Analysis files](#repository-contents) · [Team](#team) · [Limitations](#limitations)
+
+Random forest performed best in our evaluation: **88.3% accuracy and 0.9559 ROC-AUC**. We did not establish how well this would predict injuries in a future season.
 
 ## Project overview
 
